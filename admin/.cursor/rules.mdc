@@ -1,0 +1,11 @@
+---
+alwaysApply: true
+---
+
+## Project-Specific Guidelines
+
+- Define new API wrapper functions inside the `src/api/<screenName>/` folder that corresponds to the feature or screen using them.
+- When calling APIs from components, use the TanStack Query hooks provided under `src/hooks/`; create a dedicated hook there if one does not exist.
+- For dropdown-related APIs, leverage the shared `useDropDown.js` hook under `src/hooks/`.
+- Display user-facing messages exclusively through the `snack` provider located at `src/@core/providers/SnackProvider`.
+- Keep modules reasonably sized; when a file starts getting large, extract logical pieces into smaller components, hooks, or utilities instead of letting it grow endlessly.

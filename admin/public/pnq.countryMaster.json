@@ -1,0 +1,812 @@
+[{
+  "_id": 91,
+  "countryId": 91,
+  "countryName": "India",
+  "continent": "Asia",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:48.020Z"
+      }
+    }
+  }
+},
+{
+  "_id": 1,
+  "countryId": 1,
+  "countryName": "United States",
+  "continent": "North America",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:48.776Z"
+      }
+    }
+  }
+},
+{
+  "_id": 234,
+  "countryId": 234,
+  "countryName": "Nigeria",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:48.892Z"
+      }
+    }
+  }
+},
+{
+  "_id": 81,
+  "countryId": 81,
+  "countryName": "Japan",
+  "continent": "Asia",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:49.760Z"
+      }
+    }
+  }
+},
+{
+  "_id": 44,
+  "countryId": 44,
+  "countryName": "UK",
+  "continent": "Europe",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:50.781Z"
+      }
+    }
+  }
+},
+{
+  "_id": 60,
+  "countryId": 60,
+  "countryName": "Malaysia",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:51.759Z"
+      }
+    }
+  }
+},
+{
+  "_id": 90,
+  "countryId": 90,
+  "countryName": "Turkey",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:52.755Z"
+      }
+    }
+  }
+},
+{
+  "_id": 65,
+  "countryId": 65,
+  "countryName": "Singapore",
+  "continent": "Asia",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:53.765Z"
+      }
+    }
+  }
+},
+{
+  "_id": 92,
+  "countryId": 92,
+  "countryName": "Pakistan",
+  "continent": "Asia",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:54.755Z"
+      }
+    }
+  }
+},
+{
+  "_id": 852,
+  "countryId": 852,
+  "countryName": "Hongkong",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:54.835Z"
+      }
+    }
+  }
+},
+{
+  "_id": 353,
+  "countryId": 353,
+  "countryName": "IRELAND",
+  "continent": "Europe",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:55.761Z"
+      }
+    }
+  }
+},
+{
+  "_id": 7,
+  "countryId": 7,
+  "countryName": "Russia",
+  "continent": "Europe",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:56.760Z"
+      }
+    }
+  }
+},
+{
+  "_id": 972,
+  "countryId": 972,
+  "countryName": "Israel",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:56.860Z"
+      }
+    }
+  }
+},
+{
+  "_id": 94,
+  "countryId": 94,
+  "countryName": "Srilanka",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:57.757Z"
+      }
+    }
+  }
+},
+{
+  "_id": 61,
+  "countryId": 61,
+  "countryName": "Australia",
+  "continent": "Oceania",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:57.829Z"
+      }
+    }
+  }
+},
+{
+  "_id": 86,
+  "countryId": 86,
+  "countryName": "China",
+  "continent": "Asia",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:57.891Z"
+      }
+    }
+  }
+},
+{
+  "_id": 886,
+  "countryId": 886,
+  "countryName": "Taiwan",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:58.790Z"
+      }
+    }
+  }
+},
+{
+  "_id": 49,
+  "countryId": 49,
+  "countryName": "Germany",
+  "continent": "Europe",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:59.765Z"
+      }
+    }
+  }
+},
+{
+  "_id": 27,
+  "countryId": 27,
+  "countryName": "South Africa",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:59.845Z"
+      }
+    }
+  }
+},
+{
+  "_id": 977,
+  "countryId": 977,
+  "countryName": "Nepal",
+  "continent": "Asia",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:41:59.915Z"
+      }
+    }
+  }
+},
+{
+  "_id": 233,
+  "countryId": 233,
+  "countryName": "ghana",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:00.755Z"
+      }
+    }
+  }
+},
+{
+  "_id": 255,
+  "countryId": 255,
+  "countryName": "Tanzania",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:00.865Z"
+      }
+    }
+  }
+},
+{
+  "_id": 373,
+  "countryId": 373,
+  "countryName": "Moldova",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:00.950Z"
+      }
+    }
+  }
+},
+{
+  "_id": 64,
+  "countryId": 64,
+  "countryName": "Newzealand",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:01.885Z"
+      }
+    }
+  }
+},
+{
+  "_id": 56,
+  "countryId": 56,
+  "countryName": "Chile",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:02.774Z"
+      }
+    }
+  }
+},
+{
+  "_id": 46,
+  "countryId": 46,
+  "countryName": "Swedish",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:03.810Z"
+      }
+    }
+  }
+},
+{
+  "_id": 501,
+  "countryId": 501,
+  "countryName": "Belie",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:03.900Z"
+      }
+    }
+  }
+},
+{
+  "_id": 880,
+  "countryId": 880,
+  "countryName": "Bangladesh",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:04.761Z"
+      }
+    }
+  }
+},
+{
+  "_id": 254,
+  "countryId": 254,
+  "countryName": "Kenya",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:04.902Z"
+      }
+    }
+  }
+},
+{
+  "_id": 1809,
+  "countryId": 1809,
+  "countryName": "Dominican Republic",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:05.796Z"
+      }
+    }
+  }
+},
+{
+  "_id": 1268,
+  "countryId": 1268,
+  "countryName": "Antigua",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:05.864Z"
+      }
+    }
+  }
+},
+{
+  "_id": 53,
+  "countryId": 53,
+  "countryName": "Cuba",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:05.973Z"
+      }
+    }
+  }
+},
+{
+  "_id": 965,
+  "countryId": 965,
+  "countryName": "Kuwait",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:06.760Z"
+      }
+    }
+  }
+},
+{
+  "_id": 971,
+  "countryId": 971,
+  "countryName": "UAE",
+  "continent": "Asia",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:06.832Z"
+      }
+    }
+  }
+},
+{
+  "_id": 40,
+  "countryId": 40,
+  "countryName": "Romania",
+  "continent": "Europe",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:06.900Z"
+      }
+    }
+  }
+},
+{
+  "_id": 679,
+  "countryId": 679,
+  "countryName": "Fiji",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:07.020Z"
+      }
+    }
+  }
+},
+{
+  "_id": 39,
+  "countryId": 39,
+  "countryName": "Italy",
+  "continent": "Europe",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:07.754Z"
+      }
+    }
+  }
+},
+{
+  "_id": 855,
+  "countryId": 855,
+  "countryName": "Cambodia",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:07.831Z"
+      }
+    }
+  }
+},
+{
+  "_id": 84,
+  "countryId": 84,
+  "countryName": "Vietnam",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:07.900Z"
+      }
+    }
+  }
+},
+{
+  "_id": 232,
+  "countryId": 232,
+  "countryName": "Sierra leone",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:08.761Z"
+      }
+    }
+  }
+},
+{
+  "_id": 34,
+  "countryId": 34,
+  "countryName": "Spain",
+  "continent": "Europe",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:09.755Z"
+      }
+    }
+  }
+},
+{
+  "_id": 251,
+  "countryId": 251,
+  "countryName": "Ethiopia",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:10.770Z"
+      }
+    }
+  }
+},
+{
+  "_id": 962,
+  "countryId": 962,
+  "countryName": "Jordan",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:11.769Z"
+      }
+    }
+  }
+},
+{
+  "_id": 230,
+  "countryId": 230,
+  "countryName": "Mauritius",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:12.770Z"
+      }
+    }
+  }
+},
+{
+  "_id": 263,
+  "countryId": 263,
+  "countryName": "Zimbabwe",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:13.771Z"
+      }
+    }
+  }
+},
+{
+  "_id": 374,
+  "countryId": 374,
+  "countryName": "Armenia",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:13.845Z"
+      }
+    }
+  }
+},
+{
+  "_id": 30,
+  "countryId": 30,
+  "countryName": "Greece",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:14.770Z"
+      }
+    }
+  }
+},
+{
+  "_id": 1784,
+  "countryId": 1784,
+  "countryName": "St.Vincent",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:14.853Z"
+      }
+    }
+  }
+},
+{
+  "_id": 1345,
+  "countryId": 1345,
+  "countryName": "Cayman islands",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:15.760Z"
+      }
+    }
+  }
+},
+{
+  "_id": 258,
+  "countryId": 258,
+  "countryName": "Mozambique",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:15.840Z"
+      }
+    }
+  }
+},
+{
+  "_id": 1473,
+  "countryId": 1473,
+  "countryName": "Grenada",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:15.920Z"
+      }
+    }
+  }
+},
+{
+  "_id": 252,
+  "countryId": 252,
+  "countryName": "Somalia",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:16.776Z"
+      }
+    }
+  }
+},
+{
+  "_id": 975,
+  "countryId": 975,
+  "countryName": "Bhutan",
+  "continent": "Asia",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:16.877Z"
+      }
+    }
+  }
+},
+{
+  "_id": 675,
+  "countryId": 675,
+  "countryName": "Papua New Guinea",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:16.959Z"
+      }
+    }
+  }
+},
+{
+  "_id": 357,
+  "countryId": 357,
+  "countryName": "Cyprus",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:17.760Z"
+      }
+    }
+  }
+},
+{
+  "_id": 1868,
+  "countryId": 1868,
+  "countryName": "Trinidad",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:17.820Z"
+      }
+    }
+  }
+},
+{
+  "_id": 968,
+  "countryId": 968,
+  "countryName": "Oman",
+  "continent": "Asia",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:17.881Z"
+      }
+    }
+  }
+},
+{
+  "_id": 677,
+  "countryId": 677,
+  "countryName": "solomon island",
+  "continent": "Unknown",
+  "auditInfo": {
+    "created": {
+      "name": "system",
+      "on": {
+        "$date": "2026-02-23T11:42:17.955Z"
+      }
+    }
+  }
+}]

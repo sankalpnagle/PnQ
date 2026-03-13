@@ -1,0 +1,122 @@
+[
+    {
+        "type": "Setting",
+        "name": "For all screens",
+        "features": [
+            {
+                "id": 1,
+                "text": "The 'Bring me back' function will return you to your previous screen after logging in."
+            },
+            {
+                "id": 2,
+                "text": "'Allow resize' will enable automatic saving of table column sizes in QC1, Print, Online, and Print-Online-Similar-Articles."
+            },
+            {
+                "id": 3,
+                "text": "New theme palette with 19 colors. You can configure your own color palette as well."
+            },
+            {
+                "id": 4,
+                "text": "Both dark mode and light mode are available."
+            },
+            {
+                "id": 5,
+                "text": "The selected client will be automatically applied across most screens when you visit the desired screen."
+            },
+            {
+                "id": 6,
+                "text": "Date selection is available for common screens such as QC1, QC2, and others."
+            },
+            {
+                "id": 7,
+                "text": "In common settings, you can position filters at the top or bottom."
+            },
+            {
+                "id": 8,
+                "text": "*When navigating from any screen to settings, you will be taken back to the home screen, so ensure that your changes are saved."
+            },
+            {
+                "id": 9,
+                "text": "One to One live notifications."
+            }
+        ]
+    },
+    {
+        "type": "QC1",
+        "name": "Online, Print, and Print Online Similar Articles",
+        "features": [
+            {
+                "id": 1,
+                "text": "Search filters have been moved to the top or bottom (you can change this from settings)."
+            },
+            {
+                "id": 2,
+                "text": "Action buttons will be visible when articles are selected, giving the user more space."
+            },
+            {
+                "id": 3,
+                "text": "Refreshing the search will be done directly from the table (using the round refresh button)."
+            },
+            {
+                "id": 4,
+                "text": "The selected client from settings will appear in the search filter, along with the same dates."
+            },
+            {
+                "id": 5,
+                "text": "Table columns in Online and Print are resizable and will be saved automatically."
+            },
+            {
+                "id": 6,
+                "text": "Include text checkbox added to the print screen search filter."
+            },
+            {
+                "id": 7,
+                "text": "Full screen view for the qc1 online and print screen"
+            }
+        ]
+    },
+    {
+        "type": "QC2",
+        "name": "Online, Print",
+        "features": [
+            {
+                "id": 1,
+                "text": "Search filters have been moved to the top or bottom (you can change this from settings)."
+            },
+            {
+                "id": 2,
+                "text": "Apply filters and all control buttons are located inside the action filter."
+            },
+            {
+                "id": 3,
+                "text": "You can close or move the action filter anywhere on the screen."
+            },
+            {
+                "id": 4,
+                "text": "You can adjust the brightness (opacity) of the action filter."
+            },
+            {
+                "id": 5,
+                "text": "The layout of the print edit section can be changed from the edit section (settings icon)."
+            },
+            {
+                "id": 6,
+                "text": "In the online edit section, the header is stretchable."
+            },
+            {
+                "id": 7,
+                "text": "Cell editing in table using double click or single click."
+            }
+        ]
+    },
+    {
+        "type": "Manual Upload",
+        "name": "Manual Upload",
+        "features": [
+            {
+                "id": 1,
+                "text": "Manual Upload is now divided into three sections (tabs): Manual, Bulk, Other and Research."
+            }
+        ]
+    }
+]

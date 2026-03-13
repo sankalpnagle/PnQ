@@ -1,0 +1,250 @@
+[
+    {
+        "division": "Top News",
+        "sub_division": "Top News",
+        "show": false,
+        "articles": [
+            {
+                "main": {
+                    "article_id": "91692426",
+                    "division": "Top News",
+                    "subDivision": "Top News",
+                    "article": {
+                        "socialFeedId": "91692426",
+                        "title": "Amazon to invest 35 billion dollar in India by 2030.",
+                        "summary": "Amazon has announced a $35 billion investment plan in India by 2030, focusing on digital transformation, infrastructure strengthening, and innovation. The initiative aims to increase exports from $20 billion to $80 billion and create around 3.8 million jobs. Amazon will collaborate with government bodies and support traditional artisans, women-led enterprises, and startups through various programs including AI education and market access.",
+                        "source_name": "Chandrika - Kochi",
+                        "top_score": 17.82,
+                        "article_url": "https://clientarchive.pnq.co.in/article-view/?articleCode=Z0FBQUFBQnBQVU5qVWdsa3BOakl3U1dCSmJiVm85WWdjOVZxRlNQU0VielR5TXpvZXFlcVd1bnhTeTVBWjlxY3JtVmVDbzI3UDNBd0RWeDcwN3I5azRyUmVvazNWZTRROGc9PQ=="
+                    },
+                    "combined_weight": 0
+                },
+                "similar": [],
+                "articleType": "print",
+                "isParent": true,
+                "clusteringDateTime": "2025-12-13T09:10:19"
+            },
+            {
+                "main": {
+                    "article_id": "18225811799",
+                    "division": "TOP NEWS",
+                    "subDivision": "Top News",
+                    "article": {
+                        "socialFeedId": "18225811799",
+                        "title": "Google, Amazon, Microsoft, Meta: Why big techs are investing billions in their new favourite destination — India",
+                        "summary": "The article discusses recent major investments by global tech giants including Amazon, Microsoft, Google, Intel, Apple, OpenAI, and Meta in India, focusing on AI infrastructure, manufacturing, and job creation. Amazon has pledged $35 billion by 2030 to expand exports and create jobs. Other companies are building AI data centers and manufacturing facilities, highlighting India's growing importance as a hub for AI and technology development. The investments reflect India's favorable conditions for data centers and AI growth compared to other Asia Pacific markets.",
+                        "source_name": "livemint.com",
+                        "top_score": 14.05,
+                        "article_url": "https://www.livemint.com/companies/news/google-amazon-microsoft-meta-why-big-techs-are-investing-billions-in-their-new-favourite-destination-india/amp-11765515059345.html"
+                    },
+                    "combined_weight": 0
+                },
+                "similar": [
+                    {
+                        "article_id": "18225815297",
+                        "article": {
+                            "socialFeedId": "18225815297",
+                            "title": "Amazon Joins Google and Microsoft With a Massive $35 Billion Bet on India’s AI Growth",
+                            "summary": "Amazon announced a $35 billion investment plan in India by 2030, focusing on AI-driven digitisation, export growth, and job creation. The investment includes expanding fulfilment centres, logistics networks, and technology initiatives to support millions of small businesses and increase ecommerce exports. Amazon also aims to provide AI literacy and career exploration to millions of students, aligning with India's National Education Policy 2020. The plan highlights Amazon's commitment to boosting India's digital economy and employment.",
+                            "source_name": "gadgets360.com",
+                            "top_score": 17.813333333333333,
+                            "article_url": "https://www.gadgets360.com/ai/news/amazon-35-billion-ai-investment-in-india-announced-expansion-development-microsoft-google-9797210/amp"
+                        }
+                    },
+                    {
+                        "article_id": "18225816928",
+                        "article": {
+                            "socialFeedId": "18225816928",
+                            "title": "Amazon stakes $35 Billion to boost India’s AI future, Joining google and microsoft in the tech race",
+                            "summary": "Amazon has announced a $35 billion investment in India by 2030 focused on AI adoption, exports, and job creation. The investment aims to digitize small businesses, expand India's global e-commerce exports, and create millions of jobs. Amazon also plans to enhance AI education and skills development for millions of students and small businesses. This move aligns with similar investments by other tech giants like Microsoft and Google in India.",
+                            "source_name": "india.com",
+                            "top_score": 16.470000000000002,
+                            "article_url": "https://www.india.com/technology/amazon-stakes-35-billion-to-boost-indias-ai-future-joining-google-and-microsoft-in-the-tech-race-8226476/amp/"
+                        }
+                    }
+                ],
+                "articleType": "online",
+                "isParent": true,
+                "clusteringDateTime": "2025-12-13T09:10:19"
+            }
+        ]
+    },
+    {
+        "division": "Corporate",
+        "sub_division": "Sellers",
+        "show": true,
+        "articles": [
+            {
+                "main": {
+                    "article_id": "91692426",
+                    "division": "Corporate",
+                    "subDivision": "Sellers",
+                    "article": {
+                        "socialFeedId": "91692426",
+                        "title": "Amazon to invest 35 billion dollar in India by 2030.",
+                        "summary": "Amazon has announced a $35 billion investment plan in India by 2030, focusing on digital transformation, infrastructure strengthening, and innovation. The initiative aims to increase exports from $20 billion to $80 billion and create around 3.8 million jobs. Amazon will collaborate with government bodies and support traditional artisans, women-led enterprises, and startups through various programs including AI education and market access.",
+                        "source_name": "Chandrika - Kochi",
+                        "top_score": 17.82,
+                        "article_url": "https://clientarchive.pnq.co.in/article-view/?articleCode=Z0FBQUFBQnBQVU5qVWdsa3BOakl3U1dCSmJiVm85WWdjOVZxRlNQU0VielR5TXpvZXFlcVd1bnhTeTVBWjlxY3JtVmVDbzI3UDNBd0RWeDcwN3I5azRyUmVvazNWZTRROGc9PQ=="
+                    },
+                    "combined_weight": 0
+                },
+                "similar": [],
+                "articleType": "print",
+                "isParent": true,
+                "clusteringDateTime": "2025-12-13T09:10:19"
+            },
+            {
+                "main": {
+                    "article_id": "91694269",
+                    "division": "Corporate",
+                    "subDivision": "Sellers",
+                    "article": {
+                        "socialFeedId": "91694269",
+                        "title": "Amazon Partners With Govt Departments To Support Artisans, Startups, Women Enterpreneurs In India.",
+                        "summary": "The article discusses Amazon's collaboration with government departments to empower artisans, startups, and women entrepreneurs in India. It highlights Amazon's initiatives aimed at supporting diverse entrepreneurs through various programs and platforms. The partnership focuses on fostering growth and digital empowerment for local businesses and artisans across the country.",
+                        "source_name": "Janayugom - Kochi",
+                        "top_score": 17.82,
+                        "article_url": "https://clientarchive.pnq.co.in/article-view/?articleCode=Z0FBQUFBQnBQVU5qTld0VzYwWjZpSllHZXNQYlFWay1yTEE2aXNoaURGV0tMTHNHamJpTUlxeEtJT3UwbGpUdnJ4b0NRZGljcW1WRF9VVU9SZFFpVEhmYnd1enMzRzdVY0E9PQ=="
+                    },
+                    "combined_weight": 0
+                },
+                "similar": [],
+                "articleType": "print",
+                "isParent": true,
+                "clusteringDateTime": "2025-12-13T09:10:19"
+            },
+            {
+                "main": {
+                    "article_id": "91686461",
+                    "division": "Corporate",
+                    "subDivision": "Sellers",
+                    "article": {
+                        "socialFeedId": "91686461",
+                        "title": "Amazon India partners with government departments",
+                        "summary": "Amazon India announced partnerships with several government institutions including the Ministry of Micro, Small and Medium Enterprises (MoMSME), DPIIT, and Gati Shakti University under the Rail Ministry. These collaborations aim to support traditional artisans, women-led enterprises, emerging startups, and the logistics ecosystem in India. The focus is on expanding market access, capacity building, and contributing meaningfully to India's economic priorities. Amazon India’s country manager emphasized their commitment to working with these government bodies to empower entrepreneurs and artisans.",
+                        "source_name": "Virat Vaibhav - Delhi",
+                        "top_score": 17.55,
+                        "article_url": "https://clientarchive.pnq.co.in/article-view/?articleCode=Z0FBQUFBQnBQVU5qOHpYLUQ1S3BuWlFLbmtyQTlEbFF3UU5WQVJXY2dVUWxKS05fbll5SU5HQ3ZZSkhuVjVSMjFlTkJFSFItcUJZUFZ5dU8wM0hrN0VSbUFxbWN2NTlSa2c9PQ=="
+                    },
+                    "combined_weight": 0
+                },
+                "similar": [],
+                "articleType": "print",
+                "isParent": true,
+                "clusteringDateTime": "2025-12-13T09:10:19"
+            }
+        ]
+    },
+    {
+        "division": "Stores",
+        "sub_division": "Stores",
+        "show": false,
+        "articles": []
+    },
+    {
+        "division": "Policy & Issues",
+        "sub_division": "Policy & Issues",
+        "show": false,
+        "articles": []
+    },
+    {
+        "division": "Pay",
+        "sub_division": "Pay",
+        "show": false,
+        "articles": []
+    },
+    {
+        "division": "Ads",
+        "sub_division": "Ads",
+        "show": false,
+        "articles": []
+    },
+    {
+        "division": "Competition / Industry",
+        "sub_division": "Top Competition",
+        "show": false,
+        "articles": [
+            {
+                "main": {
+                    "article_id": "91691498",
+                    "division": "Competition / Industry",
+                    "subDivision": "Top Competition",
+                    "article": {
+                        "socialFeedId": "91691498",
+                        "title": "Swiggy QIP: A red flag for long-term wealth creation?",
+                        "summary": "Swiggy has launched a qualified institutional placement (QIP) shortly after its IPO to raise additional capital amid ongoing losses and cash burn. The funds will be used to expand its quick-commerce fulfillment network, marketing, and technology improvements to stay competitive against rivals like Blinkit and Zepto. Despite revenue growth, Swiggy faces challenges with equity dilution and profitability. The company aims to achieve contribution-margin positivity in quick commerce by mid-2026.",
+                        "source_name": "Mint - Delhi",
+                        "top_score": 50.04,
+                        "article_url": "https://clientarchive.pnq.co.in/article-view/?articleCode=Z0FBQUFBQnBQVU5qaFVlU215T2lWS1QxTkFMMkhJbTRVNEt5SzBXYldaTzZhcVdQZkNCT3hGcU4yemZITzVHNnZ5NHhvUi04LWp6YUs0dDBWeXlBSzlsZnJsMFpEWFk5Vmc9PQ=="
+                    },
+                    "combined_weight": 0
+                },
+                "similar": [],
+                "articleType": "print",
+                "isParent": true,
+                "clusteringDateTime": "2025-12-13T09:10:19"
+            },
+            {
+                "main": {
+                    "article_id": "91692991",
+                    "division": "Competition / Industry",
+                    "subDivision": "Top Competition",
+                    "article": {
+                        "socialFeedId": "91692991",
+                        "title": "Fidelity Int’l acquires 6.3% stake in Meesho",
+                        "summary": "Fidelity International has acquired a 6.3% stake in the e-commerce company Meesho, valued at approximately Rs 3,155 crore. The acquisition was disclosed through regulatory filings. Following the announcement, Meesho shares listed with a premium of over 53%. This investment highlights growing interest in Meesho's market presence.",
+                        "source_name": "Times Of India - Delhi",
+                        "top_score": 48.690000000000005,
+                        "article_url": "https://clientarchive.pnq.co.in/article-view/?articleCode=Z0FBQUFBQnBQVU5qQm9pN0VEbkJZdlE0Sk9aRnpLOGxySnRuRmVDYllYd0VHel9rM1lhc2NaT3lPVUdfV3JiczA3RHlLZmRCWEVqaG5NYzEzUElJanE4bEY2blJrWnZiSnc9PQ=="
+                    },
+                    "combined_weight": 0
+                },
+                "similar": [],
+                "articleType": "print",
+                "isParent": true,
+                "clusteringDateTime": "2025-12-13T09:10:19"
+            },
+            {
+                "main": {
+                    "article_id": "91685444",
+                    "division": "Competition / Industry",
+                    "subDivision": "Top Competition",
+                    "article": {
+                        "socialFeedId": "91685444",
+                        "title": "Paytm invests ₹2,250 cr in payments services arm",
+                        "summary": "One97 Communications, the owner of Paytm, has invested ₹2,250 crore in its subsidiary Paytm Payments Services Ltd (PPSL) via a rights issue. PPSL recently received RBI approval to operate as a payment aggregator after a previous ban on onboarding new merchants was lifted. The company had faced regulatory hurdles since its initial application in 2020 but has now complied with FDI rules and government requirements.",
+                        "source_name": "Millennium Post - Delhi",
+                        "top_score": 19.5,
+                        "article_url": "https://clientarchive.pnq.co.in/article-view/?articleCode=Z0FBQUFBQnBQVU5qbDhnWkVWdUZsdVpSNGJRUnM4S29zWWVfbXVDdHJ3WjVlaWhhWXVscU9fWFoybXg0aUxfa1Y4bTJxYWVzTzIxbzdXcnkyZXNiS0YzMjJCX0pDNUVoVWc9PQ=="
+                    },
+                    "combined_weight": 0
+                },
+                "similar": [],
+                "articleType": "print",
+                "isParent": true,
+                "clusteringDateTime": "2025-12-13T09:10:19"
+            },
+            {
+                "main": {
+                    "article_id": "18225817202",
+                    "division": "Competition / Industry",
+                    "subDivision": "Top Competition",
+                    "article": {
+                        "socialFeedId": "18225817202",
+                        "title": "Nykaa and Naagin's plumping gloss taps Urvashi Dholakia's ‘spicy’ persona",
+                        "summary": "Nykaa Cosmetics has collaborated with the hot sauce brand Naagin to launch a new plumping gloss that combines high shine with a spicy theme. The campaign features Urvashi Dholakia portraying a bold and fiery persona, blending nostalgia with contemporary beauty trends. The product and campaign emphasize a playful and dramatic approach to beauty, highlighting the gloss's volumizing effect and spicy appeal.",
+                        "source_name": "afaqs.com",
+                        "top_score": 12.36,
+                        "article_url": "https://www.afaqs.com/news/advertising/nykaa-and-naagins-plumping-gloss-taps-urvashi-dholakias-spicy-persona-10904607"
+                    },
+                    "combined_weight": 0
+                },
+                "similar": [],
+                "articleType": "online",
+                "isParent": true,
+                "clusteringDateTime": "2025-12-13T09:10:19"
+            }
+        ]
+    }
+]

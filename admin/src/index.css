@@ -1,0 +1,529 @@
+/* CSS Variables - Matching Taskflo Color System */
+:root {
+  /* ===== CORE THEME VARIABLES (Taskflo Style) ===== */
+  /* These are the main variables that change between light/dark mode */
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --popover: #ffffff;
+  --popover-foreground: #000000;
+  --muted: #f5f5f5;
+  --muted-foreground: #666666;
+  --border: #e0e0e0;
+  --input: #f5f5f5;
+
+  /* Dynamic Theme Colors (can be changed via ThemeContext) */
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+  --primary-light: #60a5fa;
+  --primary-dark: #2563eb;
+  --secondary: #6366f1;
+  --secondary-foreground: #ffffff;
+  --secondary-light: #818cf8;
+  --secondary-dark: #4f46e5;
+  --tertiary: #8b5cf6;
+  --tertiary-foreground: #ffffff;
+  --tertiary-light: #a78bfa;
+  --tertiary-dark: #7c3aed;
+  --accent: #f59e0b;
+  --accent-foreground: #000000;
+  --dark-teal: #3d4f4f;
+
+  /* Row highlight colors */
+  --color-row-updated: #b1f0be;
+  --color-row-selected: #ffeeba;
+  --color-row-accept: #c8e6c9;
+  --color-row-reject: #ffcdd2;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --ring: #3b82f6;
+
+  /* Gradient Variables (set dynamically by ThemeContext) */
+  --gradient-primary: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+  --gradient-primary-horizontal: linear-gradient(
+    90deg,
+    #3b82f6 0%,
+    #60a5fa 100%
+  );
+  --gradient-primary-vertical: linear-gradient(
+    180deg,
+    #3b82f6 0%,
+    #60a5fa 100%
+  );
+  --gradient-primary-radial: radial-gradient(circle, #3b82f6 0%, #2563eb 100%);
+
+  /* ===== SEMANTIC COLOR ALIASES ===== */
+  /* Background Colors */
+  --color-bg-white: var(--background);
+  --color-bg-paper: var(--muted);
+  --color-bg-off-white: #fafafa;
+  --color-bg-light-gray: #f9f9f9;
+
+  /* Text Colors */
+  --color-text-primary: var(--foreground);
+  --color-text-secondary: #424242;
+  --color-text-muted: var(--muted-foreground);
+  --color-text-light: #999999;
+  --color-text-dark: #212121;
+  --color-text-menu: #333333;
+
+  /* Border Colors */
+  --color-border-light: var(--border);
+  --color-border-medium: #dddddd;
+  --color-border-dark: #424242;
+
+  /* ===== BRAND COLORS ===== */
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-tertiary: var(--tertiary);
+  --color-accent: var(--accent);
+
+  /* ===== PRIORITY COLORS ===== */
+  --color-priority-low: #16a34a;
+  --color-priority-medium: #ea580c;
+  --color-priority-high: #dc2626;
+  --color-priority-urgent: #7c3aed;
+
+  /* ===== STATUS COLORS ===== */
+  --color-status-open: #ef4444;
+  --color-status-in-progress: #f59e0b;
+  --color-status-completed: #22c55e;
+  --color-status-closed: #6b7280;
+  --color-status-approved: #10b981;
+  --color-status-rejected: #ef4444;
+
+  /* Semantic Status Aliases */
+  --warning: #f59e0b;
+  --error: #ef4444;
+  --success: #22c55e;
+  --info: #06b6d4;
+
+  /* ===== SCROLLBAR COLORS ===== */
+  --color-scrollbar-thumb: #888888;
+  --color-scrollbar-track: #f1f1f1;
+  --color-scrollbar-thumb-hover: #555555;
+
+  /* ===== ROW HIGHLIGHT COLORS ===== */
+  --color-row-selected: #ffeeba;
+  --color-row-updated: #b1f0be;
+  --color-row-highlight: #b1f0be;
+  --color-row-processing: #fffd8f;
+  --color-row-failed: #f77b52;
+  --color-row-completed: #b0faa2;
+  --color-row-high-value: #90ee90;
+  --color-row-low-value: #d3d3d3;
+
+  /* ===== QC3 MATCH COLORS ===== */
+  --color-qc3-no-match: rgb(191, 191, 191);
+  --color-qc3-exact-match: rgb(169, 208, 142);
+  --color-qc3-high-match: rgb(198, 224, 180);
+  --color-qc3-medium-match: rgb(226, 239, 218);
+  --color-qc3-low-match: rgb(236, 245, 228);
+  --color-qc3-extra: rgb(255, 217, 102);
+  --color-qc3-accepted: rgb(144, 181, 251);
+
+  /* ===== ANIMATION COLORS ===== */
+  --color-animation-red: rgb(255, 49, 49);
+  --color-animation-green: rgb(57, 255, 20);
+
+  /* ===== CHART COLORS ===== */
+  --color-chart-1: #22c55e;
+  --color-chart-2: #3b82f6;
+  --color-chart-3: #f59e0b;
+  --color-chart-4: #8b5cf6;
+  --color-chart-5: #ef4444;
+  --color-chart-6: #06b6d4;
+  --color-chart-7: #a855f7;
+  --color-chart-8: #ec4899;
+  --color-chart-9: #14b8a6;
+  --color-chart-10: #f97316;
+
+  /* ===== QC STATUS COLORS ===== */
+  --color-qc1-online: #047857;
+  --color-qc1-print: #facc15;
+  --color-qc2-online: #06b6d4;
+  --color-qc2-print: #06b6d4;
+
+  /* ===== SOCIAL MEDIA COLORS ===== */
+  --color-twitter: #000000;
+  --color-youtube: #ff0000;
+  --color-facebook: #1877f2;
+  --color-instagram: #e1306c;
+
+  /* ===== MUI COLORS ===== */
+  --color-mui-primary-blue: #1976d2;
+  --color-mui-light-blue: #e3f2fd;
+  --color-mui-dark-blue: #1565c0;
+  --color-mui-bright-blue: #007bff;
+
+  /* ===== SHADOWS ===== */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md:
+    0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-elevated: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+
+  /* ===== GRADIENTS ===== */
+  --gradient-primary: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-light) 100%
+  );
+  --gradient-secondary: linear-gradient(
+    135deg,
+    var(--secondary) 0%,
+    #818cf8 100%
+  );
+  --gradient-accent: linear-gradient(135deg, var(--accent) 0%, #fbbf24 100%);
+}
+
+/* ===== DARK MODE ===== */
+.dark {
+  --background: #181818;
+  --foreground: #e0e0e0;
+  --card: #292828;
+  --card-foreground: #e0e0e0;
+  --popover: #292828;
+  --popover-foreground: #e0e0e0;
+  --muted: #424242;
+  --muted-foreground: #a0a0a0;
+  --border: #424242;
+  --input: #424242;
+
+  --primary-foreground: #ffffff;
+  --secondary-foreground: #ffffff;
+  --accent-foreground: #000000;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+
+  /* Override semantic aliases for dark mode */
+  --color-bg-white: var(--background);
+  --color-bg-paper: var(--card);
+  --color-bg-off-white: #0f0e0e;
+  --color-bg-light-gray: #1a1a1a;
+
+  --color-text-primary: var(--foreground);
+  --color-text-secondary: #a0a0a0;
+  --color-text-muted: var(--muted-foreground);
+  --color-text-light: #808080;
+  --color-text-dark: #f0f0f0;
+  --color-text-menu: #e0e0e0;
+
+  --color-border-light: var(--border);
+  --color-border-medium: #555555;
+  --color-border-dark: #666666;
+
+  --color-scrollbar-thumb: #555555;
+  --color-scrollbar-track: #2a2a2a;
+  --color-scrollbar-thumb-hover: #777777;
+
+  /* Dark mode shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md:
+    0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+  --shadow-lg:
+    0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+  --shadow-xl:
+    0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.4);
+  --shadow-elevated: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+}
+
+* {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* CSS */
+/* Select the scrollbar */
+::-webkit-scrollbar {
+  width: 9px; /* Set the width of the scrollbar */
+  height: 9px;
+}
+
+/* Handle of the scrollbar */
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-scrollbar-thumb);
+  border-radius: 4px; /* Rounded corners for the scrollbar handle */
+}
+
+/* Track of the scrollbar */
+::-webkit-scrollbar-track {
+  background-color: var(--color-scrollbar-track);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-scrollbar-thumb-hover);
+}
+
+.loading-spinner {
+  display: inline-block;
+  animation: rotate360 infinite 2s linear;
+}
+
+@keyframes rotate360 {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.selected-row {
+  background-color: var(--color-row-selected);
+}
+.updated-row {
+  background-color: var(--color-row-updated);
+}
+
+/* .highlight-row {
+  background-color: var(--color-row-highlight);
+} */
+
+::placeholder {
+  font-style: italic;
+  font-size: 0.9em;
+}
+
+/* dump */
+/* styles.css */
+.processing {
+  background-color: var(--color-row-processing);
+}
+
+.failed {
+  background-color: var(--color-row-failed);
+}
+
+.completed {
+  background-color: var(--color-row-completed);
+}
+
+/* analytics total efforts */
+.row-high-value {
+  background-color: var(--color-row-high-value);
+}
+
+.row-low-value {
+  background-color: var(--color-row-low-value);
+}
+
+.qc3-N {
+  /* No Match */
+  background-color: var(--color-qc3-no-match);
+}
+
+.qc3-null {
+  /* No Match */
+  background-color: var(--color-qc3-no-match);
+}
+
+.qc3-Y {
+  /* Exact Match */
+  background-color: var(--color-qc3-exact-match);
+}
+
+.qc3-Z {
+  /* Accepted Match */
+  background-color: var(--color-qc3-exact-match);
+}
+
+.qc3-P {
+  /* High Match */
+  background-color: var(--color-qc3-high-match);
+}
+
+.qc3-Q {
+  /* Medium Match */
+  background-color: var(--color-qc3-medium-match);
+}
+
+.qc3-R {
+  /* Low Match */
+  background-color: var(--color-qc3-low-match);
+}
+
+.qc3-E {
+  /* Extra */
+  background-color: var(--color-qc3-extra);
+}
+
+/* accept from table itself */
+.accept {
+  background-color: var(--color-qc3-accepted);
+}
+
+.qc3-true {
+  background-color: var(--color-qc3-exact-match);
+}
+
+@layer utilities {
+  .animate-image-border {
+    position: relative;
+  }
+
+  .animate-image-border::before,
+  .animate-image-border::after {
+    content: "";
+    position: absolute;
+    border-radius: 100vmax;
+    transition: all 0.3s ease;
+  }
+
+  .animate-image-border::before {
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 5px;
+    background: linear-gradient(
+      90deg,
+      transparent 50%,
+      rgba(255, 49, 49, 0.5),
+      var(--color-animation-red)
+    );
+    animation: animateTop 3s ease-in-out infinite;
+  }
+
+  .animate-image-border::after {
+    right: 0;
+    bottom: 0;
+    width: 0;
+    height: 5px;
+    background: linear-gradient(
+      90deg,
+      var(--color-animation-green),
+      rgba(57, 255, 20, 0.5),
+      transparent 50%
+    );
+    animation: animateBottom 3s ease-in-out infinite;
+  }
+}
+
+/* global styles */
+.flex-box {
+  display: flex;
+  align-items: center;
+}
+
+/* ===== MUI DataGrid Header Styling (v7 compatible) ===== */
+.MuiDataGrid-root [class*="container--top"],
+.MuiDataGrid-root .MuiDataGrid-container--top,
+[class*="MuiDataGrid-container--top"] {
+  background: var(--gradient-primary) !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-columnHeaders,
+.MuiDataGrid-columnHeaders,
+[class*="MuiDataGrid-columnHeaders"] {
+  background: var(--gradient-primary) !important;
+}
+
+/* Shake animation used for invalid drop feedback */
+@keyframes shake {
+  0% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-8px);
+  }
+  40% {
+    transform: translateX(8px);
+  }
+  60% {
+    transform: translateX(-6px);
+  }
+  80% {
+    transform: translateX(6px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.shake {
+  animation: shake 0.6s ease-in-out;
+}
+
+/* Make all children transparent so parent gradient shows through */
+.MuiDataGrid-root .MuiDataGrid-container--top *,
+.MuiDataGrid-container--top * {
+  background-color: transparent !important;
+}
+
+/* Ensure header text uses primary-foreground color */
+.MuiDataGrid-root .MuiDataGrid-columnHeaderTitle,
+.MuiDataGrid-root [class*="columnHeaderTitle"],
+.MuiDataGrid-columnHeaderTitle,
+[class*="MuiDataGrid-columnHeaderTitle"] {
+  color: var(--primary-foreground) !important;
+  font-weight: bold !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-columnHeader,
+.MuiDataGrid-columnHeader,
+[class*="MuiDataGrid-columnHeader"] {
+  color: var(--primary-foreground) !important;
+}
+
+/* Icons in header */
+.MuiDataGrid-root .MuiDataGrid-sortIcon,
+.MuiDataGrid-root .MuiDataGrid-menuIconButton,
+.MuiDataGrid-root .MuiDataGrid-iconButtonContainer .MuiIconButton-root,
+.MuiDataGrid-root .MuiDataGrid-columnHeaderCheckbox .MuiCheckbox-root,
+.MuiDataGrid-sortIcon,
+.MuiDataGrid-menuIconButton {
+  color: var(--primary-foreground) !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-scrollbarFiller,
+.MuiDataGrid-scrollbarFiller {
+  background-color: var(--primary) !important;
+}
+@keyframes animateTop {
+  25% {
+    width: 100%;
+    opacity: 1;
+  }
+
+  30%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes animateBottom {
+  0%,
+  50% {
+    opacity: 0;
+    width: 0;
+  }
+
+  75% {
+    opacity: 1;
+    width: 100%;
+  }
+
+  76%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(-25%);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+  50% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+}
